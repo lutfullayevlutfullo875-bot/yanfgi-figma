@@ -1,0 +1,562 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background: white;
+}
+
+
+.tepa{
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 6%;
+    font-size: 13px;
+}
+
+
+
+.menu{
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 6%;
+}
+
+.logo img{
+    width: 40px;
+}
+
+.linklar{
+    display: flex;
+    gap: 25px;
+}
+
+.linklar a{
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.iconlar{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.iconlar i{
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.iconlar img{
+    width: 35px;
+    border-radius: 50%;
+}
+
+
+.header-qism{
+    width: 88%;
+    margin: 30px auto;
+}
+
+.header-qism img{
+    width: 100%;
+    border-radius: 5px;
+}
+
+.yangi{
+    width: 88%;
+    margin: 60px auto;
+}
+
+.yozuv{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.yozuv h1{
+    font-size: 32px;
+}
+
+.yozuv a{
+    text-decoration: none;
+    color: blue;
+    font-size: 14px;
+}
+
+.kartalar{
+    display: flex;
+    gap: 25px;
+
+}
+
+.kart{
+    min-width: 220px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+
+.kart img{
+    width: 100%;
+    height: 180px;
+    margin: 15px 0;
+}
+
+.bor{
+    color: green;
+    font-size: 13px;
+}
+
+.yoq{
+    color: red;
+    font-size: 13px;
+}
+
+.yulduz{
+    color: orange;
+    margin-bottom: 10px;
+}
+
+.review{
+    color: gray;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.kart h3{
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.kart del{
+    color: gray;
+    font-size: 14px;
+}
+
+.kart h2{
+    margin-top: 8px;
+}
+
+
+.productlar{
+    width: 88%;
+    margin: 70px auto;
+    display: flex;
+    gap: 25px;
+}
+
+
+.katta-kart{
+    width: 280px;
+    height: 500px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.katta-kart img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.katta-text{
+    position: absolute;
+    left: 30px;
+    bottom: 40px;
+    color: white;
+}
+
+.katta-text h1{
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.katta-text a{
+    color: white;
+    font-size: 14px;
+}
+
+.product-grid{
+    gap: 20px;
+}
+
+.product-kart{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.product-kart img{
+    width: 100%;
+    height: 180px;
+
+    margin: 15px 0;
+}
+
+
+.msi{
+    width: 88%;
+    margin: 80px auto;
+}
+
+
+
+
+.msi-tepa{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.msi-tepa h1{
+    font-size: 30px;
+}
+
+.msi-link{
+    display: flex;
+    gap: 20px;
+}
+
+.msi-link a{
+    text-decoration: none;
+    color: gray;
+    font-size: 14px;
+}
+
+
+.msi-body{
+    display: flex;
+    gap: 25px;
+}
+
+
+.msi-katta{
+    width: 280px;
+    height: 500px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.msi-katta img{
+    width: 100%;
+    height: 100%;
+}
+
+.msi-text{
+    position: absolute;
+    left: 30px;
+    bottom: 40px;
+    color: white;
+}
+
+.msi-text h1{
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.msi-text a{
+    color: white;
+}
+
+
+.msi-gap{
+    flex: 1;
+    gap: 20px;
+}
+
+
+.msi-kart{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+
+.msi-kart img{
+    width: 100%;
+    height: 180px;
+    margin: 15px 0;
+}
+
+.gap-section{
+    width: 88%;
+    margin: 80px auto;
+    gap: 25px;
+}
+
+
+.gap-left{
+    position: relative;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.gap-left img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.gap-text{
+    position: absolute;
+    left: 30px;
+    bottom: 40px;
+    color: white;
+}
+
+.gap-text h1{
+    font-size: 38px;
+    line-height: 50px;
+    margin-bottom: 15px;
+}
+
+.gap-text a{
+    color: white;
+}
+
+
+
+
+.gap-right{
+    gap: 20px;
+}
+
+
+
+
+.gap-kart{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.gap-kart img{
+    width: 100%;
+    height: 180px;
+    margin: 15px 0;
+}
+
+
+.brandlar{
+    width: 88%;
+    margin: 80px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.brandlar img{
+    width: 120px;
+    transition: 0.3s;
+}
+
+.insta{
+    width: 88%;
+    margin: 80px auto;
+    text-align: center;
+}
+
+.insta h1{
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.insta p{
+    color: gray;
+    margin-bottom: 40px;
+}
+
+.insta-gap{
+    gap: 20px;
+}
+
+.insta-gap img{
+    width: 100%;
+    height: 250px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+
+footer{
+    background: black;
+    color: white;
+    margin-top: 80px;
+    padding: 70px 6% 30px;
+}
+
+
+.footer-tepa{
+    display: flex;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.footer-box{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-box h2{
+    margin-bottom: 10px;
+}
+
+.footer-box a{
+    text-decoration: none;
+    color: #bdbdbd;
+    font-size: 14px;
+}
+
+.footer-box a:hover{
+    color: white;
+}
+
+
+
+
+.footer-past{
+    border-top: 1px solid grey;
+    padding-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.social{
+    display: flex;
+    gap: 20px;
+}
+
+.social i{
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.tolov{
+    display: flex;
+    gap: 10px;
+}
+
+.tolov img{
+    width: 50px;
+}
+
+
+@media(max-width:1000px){
+
+    .tepa{
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .linklar{
+        display: none;
+    }
+
+}
+
+@media(max-width:700px){
+
+    .menu{
+        padding: 20px;
+    }
+
+    .header-qism{
+        width: 95%;
+    }
+
+}
+
+@media(max-width:700px){
+
+    .footer-past{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .brandlar{
+        justify-content: center;
+    }
+
+}
+@media(max-width:700px){
+
+    .yozuv{
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+}
+@media(max-width:1100px){
+
+    .productlar{
+        flex-direction: column;
+    }
+
+    .katta-kart{
+        width: 100%;
+        height: 400px;
+    }
+
+}
+
+@media(max-width:700px){
+
+    .product-grid{
+        grid-template-columns: 1fr;
+    }
+
+}
+@media(max-width:1200px){
+
+    .grid-right{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:900px){
+
+    .grid-section{
+        grid-template-columns: 1fr;
+    }
+
+    .grid-left{
+        height: 400px;
+    }
+
+}
+
+@media(max-width:650px){
+
+    .grid-right{
+        grid-template-columns: 1fr;
+    }
+
+}
